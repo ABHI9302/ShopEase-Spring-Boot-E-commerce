@@ -1,1 +1,1 @@
-# AbhiMart-Spring-Boot-E-commerce
+#ShopEase-Spring-Boot-E-commerce
